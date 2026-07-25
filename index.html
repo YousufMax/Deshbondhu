@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Optimization -->
+    <title>Deshbondhu Masala | Premium, Pure & Authentic Bangladeshi Spices</title>
+    <meta name="description" content="Discover the rich aroma and natural taste of Deshbondhu Masala. Premium quality, hygienically processed authentic Bangladeshi spices made from carefully selected ingredients.">
+    <link rel="canonical" href="https://deshbondhumasala.com">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Deshbondhu Masala | Premium Authentic Spices">
+    <meta property="og:description" content="Premium quality, fresh, and hygienically processed authentic Bangladeshi spices with rich aroma and natural taste.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=80&w=1200">
+    <meta property="og:url" content="https://deshbondhumasala.com">
+    
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Deshbondhu Masala | Premium Authentic Spices">
+    <meta name="twitter:description" content="Premium quality, fresh, and hygienically processed authentic Bangladeshi spices.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        spice: {
+                            red: '#8B0000',
+                            saffron: '#FF9933',
+                            gold: '#FFD700',
+                            brown: '#654321',
+                            green: '#228B22',
+                            cream: '#FFFDD0',
+                            charcoal: '#1A1A1A'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Marcellus', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Lucide Icons Custom CSS Setup -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        .premium-gradient-chili {
+            background: linear-gradient(135deg, #5C0000 0%, #8B0000 50%, #B22222 100%);
+        }
+        .premium-gradient-turmeric {
+            background: linear-gradient(135deg, #FF8C00 0%, #FF9933 50%, #FFD700 100%);
+        }
+        .glass-card {
+            background: rgba(26, 26, 26, 0.75);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 215, 0, 0.15);
+        }
+        .spice-mesh {
+            background-color: #1A1A1A;
+            background-image: radial-gradient(rgba(139, 0, 0, 0.15) 1px, transparent 0), radial-gradient(rgba(255, 153, 51, 0.1) 1px, transparent 0);
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1A1A1A;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #8B0000;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #FF9933;
+        }
+    </style>
+    
+    <!-- Structured Data / JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Deshbondhu Masala",
+      "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=80&w=600",
+      "description": "Premium Spice Manufacturer & Supplier in Bangladesh.",
+      "telephone": "+8801700000000",
+      "email": "info@deshbondhumasala.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Khatunganj Commercial Area",
+        "addressLocality": "Chittagong",
+        "addressCountry": "BD"
+      },
+      "priceRange": "$$"
+    }
+    </script>
+</head>
+<body class="font-sans text-stone-200 bg-spice-charcoal spice-mesh antialiased overflow-x-hidden selection:bg-spice-saffron selection:text-spice-charcoal">
+
+    <!-- Configuration System Registry -->
+    <script>
+        const APP_CONFIG = {
+            GOOGLE_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbz1IWuYeWKLHWMCHrEoG0oVL40Wk745E-xjx1kZaeNmY4_p6QkU5l8yuSyzesFFpg3y6g/exec",
+            DEVELOPER_ID: "AKfycbz1IWuYeWKLHWMCHrEoG0oVL40Wk745E-xjx1kZaeNmY4_p6QkU5l8yuSyzesFFpg3y6g",
+            TELEGRAM_BOT_TOKEN: "8798885642:AAFSsqdJOwIZNIpigXz4xW_KkAVhjrkhtnk",
+            TELEGRAM_CHAT_ID: "7426322515"
+        };
+    </script>
+
+    <!-- Header / Navigation -->
+    <header id="main-nav" class="fixed top-0 left-0 w-full z-40 transition-all duration-300 bg-transparent py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-3 group" aria-label="DeshBondhu Masala home">
+                <span class="font-serif text-2xl sm:text-3xl tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-white via-spice-gold to-spice-saffron">
+                    DESHBONDHU
+                </span>
+                <span class="text-xs tracking-[0.25em] bg-spice-red text-white px-2 py-0.5 rounded font-bold border border-spice-gold/30">MASALA</span>
+            </a>
+
+            <!-- Desktop nav -->
+            <nav id="desktop-nav" class="hidden md:flex items-center gap-8 font-medium text-sm tracking-wide">
+                <a href="#" class="hover:text-spice-gold transition-colors text-spice-gold">Home</a>
+                <a href="#about" class="hover:text-spice-gold transition-colors">Why Choose Us</a>
+                <a href="#products" class="hover:text-spice-gold transition-colors">Our Spices</a>
+                <a href="#reviews" class="hover:text-spice-gold transition-colors">Reviews</a>
+                <a href="#faq" class="hover:text-spice-gold transition-colors">FAQ</a>
+                <a href="#contact" class="hover:text-spice-gold transition-colors">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <a href="#products" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-spice-red to-spice-saffron text-white font-semibold text-xs uppercase tracking-wider hover:shadow-lg hover:shadow-spice-red/20 transition-all border border-spice-gold/20 focus:outline-none focus:ring-2 focus:ring-spice-gold">
+                    Order Now <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+                </a>
+
+                <!-- Mobile menu button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white hover:text-spice-gold transition-colors p-2 rounded focus:outline-none focus:ring-2 focus:ring-spice-gold" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <svg id="mobile-menu-icon" xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Context -->
+    <div id="mobile-menu" class="fixed inset-0 z-50 bg-spice-charcoal/95 backdrop-blur-lg hidden flex-col justify-center items-center gap-8 text-xl font-serif tracking-widest transition-all duration-300" role="dialog" aria-modal="true" aria-hidden="true">
+        <button id="mobile-menu-close" class="absolute top-6 right-6 text-white hover:text-spice-gold p-2 rounded focus:outline-none focus:ring-2 focus:ring-spice-gold" aria-label="Close menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+        <nav class="flex flex-col items-center gap-6 w-full px-8" aria-label="Mobile navigation">
+            <a href="index.html" class="mobile-link text-spice-gold text-2xl">Home</a>
+            <a href="#about" class="mobile-link text-2xl">Why Choose Us</a>
+            <a href="#products" class="mobile-link text-2xl">Our Spices</a>
+            <a href="#reviews" class="mobile-link text-2xl">Reviews</a>
+            <a href="#faq" class="mobile-link text-2xl">FAQ</a>
+            <a href="#contact" class="mobile-link text-2xl">Contact</a>
+        </nav>
+    </div>
+
+    <script>
+        (function(){
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            const closeBtn = document.getElementById('mobile-menu-close');
+            const links = menu.querySelectorAll('.mobile-link');
+            const icon = document.getElementById('mobile-menu-icon');
+
+            function openMenu(){
+                menu.classList.remove('hidden');
+                menu.setAttribute('aria-hidden','false');
+                btn.setAttribute('aria-expanded','true');
+                document.body.style.overflow = 'hidden';
+            }
+            function closeMenu(){
+                menu.classList.add('hidden');
+                menu.setAttribute('aria-hidden','true');
+                btn.setAttribute('aria-expanded','false');
+                document.body.style.overflow = '';
+            }
+
+            btn.addEventListener('click', function(){
+                if(menu.classList.contains('hidden')) openMenu(); else closeMenu();
+            });
+            closeBtn.addEventListener('click', closeMenu);
+            links.forEach(l=> l.addEventListener('click', closeMenu));
+            // close on ESC
+            document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeMenu(); });
+        })();
+    </script>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center pt-24 overflow-hidden">
+        <!-- Ambient Particles Canvas Stack -->
+        <div class="absolute inset-0 z-0 opacity-40 mix-blend-color-dodge pointer-events-none">
+            <div class="absolute top-1/4 left-1/4 w-72 h-72 bg-spice-red rounded-full filter blur-[100px] animate-pulse"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-spice-saffron rounded-full filter blur-[120px] animation-delay-2000"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center py-12">
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-spice-red/20 border border-spice-red/40 text-spice-saffron text-xs font-semibold uppercase tracking-widest mx-auto lg:mx-0">
+                    <i data-lucide="sparkles" class="w-4 h-4 text-spice-gold"></i> 100% Pure & Hygienic Spices
+                </div>
+                <h1 class="font-serif text-4xl sm:text-5xl lg:text-7xl text-white tracking-tight leading-none">
+                    Bring Authentic <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-spice-saffron via-spice-gold to-yellow-200">Bangladeshi Taste</span><br>
+                    To Your Kitchen
+                </h1>
+                <p class="text-stone-300 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 font-light leading-relaxed">
+                    Crafted from carefully selected, naturally dried premium ingredients. Milled using innovative low-temperature hygiene tech to fully preserve natural essential oils, rich aroma, and natural taste.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                    <a href="#products" class="w-full sm:w-auto text-center px-8 py-4 rounded-full bg-gradient-to-r from-spice-red via-red-700 to-spice-saffron text-white font-bold text-sm uppercase tracking-wider shadow-xl shadow-spice-red/30 hover:scale-105 transition-transform duration-200">
+                        Explore Our Range
+                    </a>
+                    <a href="#about" class="w-full sm:w-auto text-center px-8 py-4 rounded-full bg-white/5 hover:bg-white/10 text-white font-bold text-sm uppercase tracking-wider border border-white/10 transition-colors">
+                        Our Heritage
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Hero Graphics Stack -->
+            <div class="lg:col-span-5 relative flex justify-center items-center">
+                <div class="absolute w-72 h-72 sm:w-96 sm:h-96 rounded-full border border-spice-gold/10 animate-spin" style="animation-duration: 40s;"></div>
+                <div class="absolute w-60 h-60 sm:w-80 sm:h-80 rounded-full border border-dashed border-spice-saffron/20 animate-spin" style="animation-duration: 25s; animation-direction: reverse;"></div>
+                <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=80&w=600" 
+                     alt="Premium Bangladeshi Spices Composition" 
+                     class="relative z-10 w-64 h-64 sm:w-80 sm:h-80 object-cover rounded-full shadow-2xl shadow-black/80 border-4 border-spice-gold/20 transform hover:scale-105 transition-transform duration-500">
+            </div>
+        </div>
+
+        <!-- Trust Badges Line Matrix -->
+        <div class="absolute bottom-0 left-0 w-full border-t border-white/5 bg-spice-charcoal/60 backdrop-blur-md py-6 z-20">
+            <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-3 group">
+                    <div class="p-2.5 rounded-xl bg-spice-red/10 text-spice-saffron border border-spice-red/20 group-hover:scale-110 transition-transform"><i data-lucide="truck" class="w-5 h-5"></i></div>
+                    <div class="text-left"><p class="text-sm font-bold text-white leading-none">Fast Delivery</p><p class="text-xs text-stone-400 mt-1">Across Bangladesh</p></div>
+                </div>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-3 group">
+                    <div class="p-2.5 rounded-xl bg-spice-red/10 text-spice-saffron border border-spice-red/20 group-hover:scale-110 transition-transform"><i data-lucide="shield-check" class="w-5 h-5"></i></div>
+                    <div class="text-left"><p class="text-sm font-bold text-white leading-none">100% Pure</p><p class="text-xs text-stone-400 mt-1">No Fillers / Chemical</p></div>
+                </div>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-3 group">
+                    <div class="p-2.5 rounded-xl bg-spice-red/10 text-spice-saffron border border-spice-red/20 group-hover:scale-110 transition-transform"><i data-lucide="leaf" class="w-5 h-5"></i></div>
+                    <div class="text-left"><p class="text-sm font-bold text-white leading-none">Natural Ingredients</p><p class="text-xs text-stone-400 mt-1">Locally Sourced</p></div>
+                </div>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-3 group">
+                    <div class="p-2.5 rounded-xl bg-spice-red/10 text-spice-saffron border border-spice-red/20 group-hover:scale-110 transition-transform"><i data-lucide="award" class="w-5 h-5"></i></div>
+                    <div class="text-left"><p class="text-sm font-bold text-white leading-none">Premium Quality</p><p class="text-xs text-stone-400 mt-1">Export Grade Certification</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="about" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <div class="text-center space-y-4 max-w-3xl mx-auto mb-16">
+            <h2 class="font-serif text-3xl sm:text-5xl text-white">The Secret of Unmatched Flavor</h2>
+            <div class="w-24 h-1 bg-gradient-to-r from-spice-red to-spice-saffron mx-auto rounded-full"></div>
+            <p class="text-stone-400 text-sm sm:text-base font-light">We redefine culinary traditions by offering pure kitchen ingredients treated via strict clinical frameworks to ensure complete authenticity.</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="glass-card p-8 rounded-2xl group hover:border-spice-saffron/40 transition-all duration-300 hover:-translate-y-1">
+                <div class="w-12 h-12 rounded-xl premium-gradient-chili flex items-center justify-center text-white mb-6 shadow-lg shadow-spice-red/20"><i data-lucide="crown" class="w-6 h-6"></i></div>
+                <h3 class="text-xl font-bold text-white mb-3">Premium Quality</h3>
+                <p class="text-stone-400 text-sm leading-relaxed font-light">Only the top-tier crop yield passes our strict color, density, and humidity verification criteria.</p>
+            </div>
+            <div class="glass-card p-8 rounded-2xl group hover:border-spice-saffron/40 transition-all duration-300 hover:-translate-y-1">
+                <div class="w-12 h-12 rounded-xl premium-gradient-turmeric flex items-center justify-center text-white mb-6 shadow-lg shadow-spice-saffron/20"><i data-lucide="sparkles" class="w-6 h-6"></i></div>
+                <h3 class="text-xl font-bold text-white mb-3">Fresh Ingredients</h3>
+                <p class="text-stone-400 text-sm leading-relaxed font-light">Sourced directly from certified regional farms in Bangladesh and packed instantly to maintain volatile oils.</p>
+            </div>
+            <div class="glass-card p-8 rounded-2xl group hover:border-spice-saffron/40 transition-all duration-300 hover:-translate-y-1">
+                <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-amber-800 to-amber-950 flex items-center justify-center text-white mb-6 border border-amber-700/30"><i data-lucide="ban" class="w-6 h-6"></i></div>
+                <h3 class="text-xl font-bold text-white mb-3">No Artificial Color</h3>
+                <p class="text-stone-400 text-sm leading-relaxed font-light">Absolutely zero added synthetic dyes, chemical agents, fillers, or artificial computational texturizers.</p>
+            </div>
+            <div class="glass-card p-8 rounded-2xl group hover:border-spice-saffron/40 transition-all duration-300 hover:-translate-y-1">
+                <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-emerald-800 to-emerald-950 flex items-center justify-center text-white mb-6 border border-emerald-700/30"><i data-lucide="wind" class="w-6 h-6"></i></div>
+                <h3 class="text-xl font-bold text-white mb-3">Rich Aroma</h3>
+                <p class="text-stone-400 text-sm leading-relaxed font-light">Low-temperature grinding technology systematically guarantees the raw aroma fills your cooking space.</p>
+            </div>
+            <div class="glass-card p-8 rounded-2xl group hover:border-spice-saffron/40 transition-all duration-300 hover:-translate-y-1">
+                <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-stone-700 to-stone-900 flex items-center justify-center text-white mb-6 border border-stone-600/30"><i data-lucide="heart-pulse" class="w-6 h-6"></i></div>
+                <h3 class="text-xl font-bold text-white mb-3">Hygienically Processed</h3>
+                <p class="text-stone-400 text-sm leading-relaxed font-light">Fully automated untouched industrial parsing systems matching absolute global health protocols.</p>
+            </div>
+            <div class="glass-card p-8 rounded-2xl group hover:border-spice-saffron/40 transition-all duration-300 hover:-translate-y-1">
+                <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-yellow-700 to-yellow-900 flex items-center justify-center text-white mb-6 border border-yellow-600/30"><i data-lucide="banknote" class="w-6 h-6"></i></div>
+                <h3 class="text-xl font-bold text-white mb-3">Affordable Price</h3>
+                <p class="text-stone-400 text-sm leading-relaxed font-light">Direct-to-consumer delivery models optimize the pricing architecture without dropping value matrices.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spices Catalog Section -->
+    <section id="products" class="py-24 bg-black/40 border-y border-white/5 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-4 max-w-3xl mx-auto mb-16">
+                <h2 class="font-serif text-3xl sm:text-5xl text-white">Our Signature Blends</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-spice-red to-spice-saffron mx-auto rounded-full"></div>
+                <p class="text-stone-400 text-sm sm:text-base font-light">Select your preferred packaging size variant below. Every pack is nitrogen-sealed to capture absolute field freshness.</p>
+            </div>
+            
+            <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <!-- Products dynamically injected via JavaScript to manage state mapping effortlessly -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Deep Value Benefits Section -->
+    <section class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="glass-card rounded-3xl overflow-hidden grid grid-cols-1 lg:grid-cols-2 items-center border border-spice-gold/10">
+            <div class="p-8 sm:p-12 lg:p-16 space-y-6">
+                <div class="text-xs font-bold uppercase tracking-widest text-spice-saffron flex items-center gap-2">
+                    <span class="w-6 h-[1px] bg-spice-saffron"></span> Traditional Heritage Met Modern Tech
+                </div>
+                <h2 class="font-serif text-3xl sm:text-4xl text-white leading-tight">Preserving Natural Oils via Low-Temperature Mills</h2>
+                <p class="text-stone-300 text-sm sm:text-base font-light leading-relaxed">
+                    Standard high-speed mechanical milling units superheat spices up to 90°C, which completely evaporates the crucial natural essential oils responsible for authentic taste and distinct health benefits.
+                </p>
+                <div class="space-y-4 pt-2">
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-6 h-6 rounded-full bg-spice-green/20 text-spice-green flex items-center justify-center mt-0.5"><i data-lucide="check" class="w-4 h-4"></i></div>
+                        <div><p class="text-white font-semibold text-sm">Cryogenic Smart Pulverization</p><p class="text-xs text-stone-400">Maintains structural processing heat strictly below 35°C to preserve natural properties.</p></div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-6 h-6 rounded-full bg-spice-green/20 text-spice-green flex items-center justify-center mt-0.5"><i data-lucide="check" class="w-4 h-4"></i></div>
+                        <div><p class="text-white font-semibold text-sm">Triple-Layer Metallic Shielding</p><p class="text-xs text-stone-400">Protects structural powder assets from external moisture, light deterioration, and structural decay.</p></div>
+                    </div>
+                </div>
+            </div>
+            <div class="relative h-64 lg:h-full min-h-[350px]">
+                <img src="https://images.unsplash.com/photo-1532336414038-cf19250c5757?auto=format&fit=crop&q=80&w=800" 
+                     alt="Spices Processing Verification" 
+                     class="absolute inset-0 w-full h-full object-cover opacity-80 mix-blend-luminosity hover:opacity-100 transition-opacity duration-700">
+                <div class="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-spice-charcoal via-transparent to-transparent"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="reviews" class="py-24 bg-stone-950/60 border-t border-white/5 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-4 max-w-3xl mx-auto mb-16">
+                <h2 class="font-serif text-3xl sm:text-5xl text-white">Loved by Homemakers & Chefs</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-spice-red to-spice-saffron mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-2xl relative flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex text-spice-gold"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                        <p class="text-stone-300 text-sm italic font-light">"The aroma of the Kacchi Masala is exactly like old Dhaka wedding ceremonies. Pure perfection without any artificial trace."</p>
+                    </div>
+                    <div class="flex items-center gap-4 mt-6 pt-4 border-t border-white/5">
+                        <div class="w-10 h-10 rounded-full bg-spice-red/30 flex items-center justify-center font-bold text-sm text-spice-saffron">FN</div>
+                        <div><p class="text-sm font-bold text-white leading-none">Farzana Niazi</p><p class="text-xs text-stone-500 mt-1">Homemaker, Gulshan</p></div>
+                    </div>
+                </div>
+                <div class="glass-card p-8 rounded-2xl relative flex flex-col justify-between border-spice-saffron/30">
+                    <div class="space-y-4">
+                        <div class="flex text-spice-gold"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                        <p class="text-stone-300 text-sm italic font-light">"As a restaurateur, consistency is everything. Deshbondhu provides the exact pungency index in their dry chili powder batch after batch."</p>
+                    </div>
+                    <div class="flex items-center gap-4 mt-6 pt-4 border-t border-white/5">
+                        <div class="w-10 h-10 rounded-full bg-spice-saffron/30 flex items-center justify-center font-bold text-sm text-white">HR</div>
+                        <div><p class="text-sm font-bold text-white leading-none">Chef Hasan Rahman</p><p class="text-xs text-stone-500 mt-1">Culinary Director, Radish Bistro</p></div>
+                    </div>
+                </div>
+                <div class="glass-card p-8 rounded-2xl relative flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex text-spice-gold"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                        <p class="text-stone-300 text-sm italic font-light">"Their Cumin powder has a distinctive earthy tone that you only get when you roast it clean at home. Saved me hours of tedious processing work!"</p>
+                    </div>
+                    <div class="flex items-center gap-4 mt-6 pt-4 border-t border-white/5">
+                        <div class="w-10 h-10 rounded-full bg-spice-brown/60 flex items-center justify-center font-bold text-sm text-spice-gold">AK</div>
+                        <div><p class="text-sm font-bold text-white leading-none">Anika Kabir</p><p class="text-xs text-stone-500 mt-1">Corporate Executive, Uttara</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion Matrix Section -->
+    <section id="faq" class="py-24 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center space-y-4 mb-16">
+            <h2 class="font-serif text-3xl sm:text-5xl text-white">Frequently Asked Questions</h2>
+            <div class="w-24 h-1 bg-gradient-to-r from-spice-red to-spice-saffron mx-auto rounded-full"></div>
+        </div>
+
+        <div class="space-y-4">
+            <div class="glass-card rounded-xl overflow-hidden border border-white/5">
+                <button class="faq-btn w-full px-6 py-5 text-left flex justify-between items-center text-white hover:text-spice-gold transition-colors font-medium">
+                    <span>What makes Deshbondhu Masala premium grade?</span>
+                    <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+                </button>
+                <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-black/20">
+                    <p class="p-6 text-sm text-stone-400 font-light leading-relaxed">We pick components by sizing benchmarks and dry them inside safe solar containment facilities to maintain raw active essential oils. No industrial fillers, starch, or artificial sorting color matrices are ever loaded into our production run.</p>
+                </div>
+            </div>
+            <div class="glass-card rounded-xl overflow-hidden border border-white/5">
+                <button class="faq-btn w-full px-6 py-5 text-left flex justify-between items-center text-white hover:text-spice-gold transition-colors font-medium">
+                    <span>How does the local distribution processing operate?</span>
+                    <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+                </button>
+                <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-black/20">
+                    <p class="p-6 text-sm text-stone-400 font-light leading-relaxed">Orders are immediately routed through secure internal frameworks directly to premium logistical dispatch vendors. Delivery within Dhaka takes 24-48 business hours; regional upazila delivery routes complete within 3-5 business days maximum.</p>
+                </div>
+            </div>
+            <div class="glass-card rounded-xl overflow-hidden border border-white/5">
+                <button class="faq-btn w-full px-6 py-5 text-left flex justify-between items-center text-white hover:text-spice-gold transition-colors font-medium">
+                    <span>Can I modify order parameters after checkout confirmation?</span>
+                    <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+                </button>
+                <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-black/20">
+                    <p class="p-6 text-sm text-stone-400 font-light leading-relaxed">Since our warehouse engines package materials in real-time, order parameter adjustments must be requested via telephone hotline confirmation inside 30 minutes from form execution.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section Map Ecosystem -->
+    <section id="contact" class="py-24 bg-black/30 border-t border-white/5 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+            <div class="lg:col-span-5 space-y-8">
+                <div>
+                    <h2 class="font-serif text-3xl sm:text-5xl text-white mb-4">Connect With Us</h2>
+                    <div class="w-20 h-1 bg-gradient-to-r from-spice-red to-spice-saffron rounded-full"></div>
+                </div>
+                <p class="text-stone-400 font-light text-sm sm:text-base leading-relaxed">Have custom commercial manufacturing queries, distributor partnership proposals, or structural institutional sourcing needs? Contact our regional corporate office directly.</p>
+                
+                <div class="space-y-6">
+                    <div class="flex gap-4 items-center">
+                        <div class="w-11 h-11 rounded-xl bg-spice-red/10 text-spice-saffron flex items-center justify-center border border-spice-red/20"><i data-lucide="phone" class="w-5 h-5"></i></div>
+                        <div><p class="text-xs text-stone-500 uppercase font-bold tracking-wider">Hotline Platform</p><p class="text-white text-base font-semibold mt-0.5">+880 1700 000000</p></div>
+                    </div>
+                    <div class="flex gap-4 items-center">
+                        <div class="w-11 h-11 rounded-xl bg-spice-red/10 text-spice-saffron flex items-center justify-center border border-spice-red/20"><i data-lucide="mail" class="w-5 h-5"></i></div>
+                        <div><p class="text-xs text-stone-500 uppercase font-bold tracking-wider">Email Support</p><p class="text-white text-base font-semibold mt-0.5">info@deshbondhumasala.com</p></div>
+                    </div>
+                    <div class="flex gap-4 items-center">
+                        <div class="w-11 h-11 rounded-xl bg-spice-red/10 text-spice-saffron flex items-center justify-center border border-spice-red/20"><i data-lucide="map-pin" class="w-5 h-5"></i></div>
+                        <div><p class="text-xs text-stone-500 uppercase font-bold tracking-wider">Headquarters Address</p><p class="text-white text-sm font-semibold mt-0.5">Plot 45, Khatunganj Commercial Center, Chittagong, Bangladesh</p></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="lg:col-span-7 w-full h-96 rounded-2xl overflow-hidden border border-white/10 shadow-2xl relative bg-stone-900">
+                <!-- Premium Stylized Interactive Map Container -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14763.557451478239!2d91.83407985!3d22.329486!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30acd8a4253dbd9d%3A0x6bba46c9c1bcf4d1!2sKhatunganj%2C%20Chattogram!5e0!3m2!1sen!2sbd!4v1710000000000!5m2!1sen!2sbd" 
+                        class="w-full h-full absolute inset-0 border-0 filter invert-[0.9] hue-rotate-[180deg] grayscale opacity-80 hover:opacity-100 transition-opacity duration-300" 
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Architecture Footer -->
+    <footer class="bg-stone-950 border-t border-white/5 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+            <div class="space-y-4">
+                <a href="#" class="font-serif text-2xl tracking-wider text-white">DESHBONDHU <span class="text-xs tracking-[0.25em] bg-spice-red text-white px-2 py-0.5 rounded font-bold border border-spice-gold/30">MASALA</span></a>
+                <p class="text-xs text-stone-500 font-light leading-relaxed">Processing premium purity architectural metrics to preserve true regional Bangladeshi cuisine identities dynamically.</p>
+            </div>
+            <div>
+                <h4 class="text-sm font-bold uppercase tracking-wider text-spice-gold mb-4">Quick Links</h4>
+                <div class="flex flex-col gap-2.5 text-xs text-stone-400">
+                    <a href="#" class="hover:text-white transition-colors">Home</a>
+                    <a href="#about" class="hover:text-white transition-colors">Why Choose Us</a>
+                    <a href="#products" class="hover:text-white transition-colors">Spices Catalog</a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-sm font-bold uppercase tracking-wider text-spice-gold mb-4">Legal Framework</h4>
+                <div class="flex flex-col gap-2.5 text-xs text-stone-400">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                    <a href="#" class="hover:text-white transition-colors">BSTI Certification Matrix</a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-sm font-bold uppercase tracking-wider text-spice-gold mb-4">Follow Our Journey</h4>
+                <div class="flex gap-4 text-stone-400">
+                    <a href="#" class="p-2 rounded-lg bg-white/5 hover:bg-spice-saffron hover:text-spice-charcoal transition-all"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+                    <a href="#" class="p-2 rounded-lg bg-white/5 hover:bg-spice-saffron hover:text-spice-charcoal transition-all"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+                    <a href="#" class="p-2 rounded-lg bg-white/5 hover:bg-spice-saffron hover:text-spice-charcoal transition-all"><i data-lucide="youtube" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-white/5 pt-6 text-center text-xs text-stone-600">
+            &copy; 2026 Deshbondhu Masala Commercial Networks. All rights reserved. Designed for ultimate conversion performance.
+        </div>
+    </footer>
+
+    <!-- Buy Now Master Operational Modal Overlay -->
+    <div id="order-modal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4 overflow-y-auto">
+        <div class="glass-card w-full max-w-2xl rounded-2xl border border-spice-gold/30 shadow-2xl overflow-hidden max-h-[90vh] flex flex-col my-8 transform scale-95 opacity-0 transition-all duration-300" id="modal-container">
+            <!-- Modal Header -->
+            <div class="p-6 border-b border-white/5 flex justify-between items-center premium-gradient-chili relative">
+                <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_0)] bg-[size:16px_16px]"></div>
+                <div class="relative z-10">
+                    <h3 class="font-serif text-xl sm:text-2xl text-white tracking-wide">Secure Order Placement</h3>
+                    <p class="text-xs text-spice-gold/80 mt-0.5">Complete your operational delivery information matrix</p>
+                </div>
+                <button type="button" id="modal-close-btn" class="relative z-10 p-1.5 rounded-full bg-black/20 text-white hover:bg-black/40 transition-colors">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- Modal Core Scroll Form Body -->
+            <form id="order-form" class="p-6 space-y-5 overflow-y-auto flex-1 text-sm text-stone-300" novalidate>
+                <!-- Product and Weight Parameter Cluster -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div class="sm:col-span-1">
+                        <label for="form-product" class="block text-xs font-bold uppercase tracking-wider text-stone-400 mb-1.5">Selected Spice</label>
+                        <select id="form-product" name="productName" class="w-full bg-stone-900 border border-white/10 rounded-lg px-3 py-2.5 text-white focus:border-spice-saffron focus:outline-none transition-colors">
+                            <!-- Injected dynamically based on entry context -->
+                        </select>
+                    </div>
+                    <div>
+                        <label for="form-weight" class="block text-xs font-bold uppercase tracking-wider text-stone-400 mb-1.5">Weight Pack Size</label>
+                        <select id="form-weight" name="weightSelection" class="w-full bg-stone-900 border border-white/10 rounded-lg px-3 py-2.5 text-white focus:border-spice-saffron focus:outline-none transition-colors">
+                            <option value="100g">100g Pack</option>
+                            <option value="200g">200g Pack</option>
+                            <option value="250g">250g Pack</option>
+                            <option value="500g">500g Pack</option>
+                            <option value="1kg">1kg Jumbo Pack</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="form-quantity" class="block text-xs font-bold uppercase tracking-wider text-stone-400 mb-1.5">Quantity (Units)</label>
+                        <input type="number" id="form-quantity" name="quantity" min="1" max="100" value="1" class="w-full bg-stone-900 border border-white/10 rounded-lg px-3 py-2.5 text-white focus:border-spice-saffron focus:outline-none transition-colors">
+                    </div>
+                </div>
+
+                <!-- Customer Identity Specifications -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="form-name" class="block text-xs font-bold uppercase tracking-wider text-stone-400 mb-1.5">Full Customer Name *</label>
+                        <input type="text" id="form-name" name="customerName" placeholder="e.g. Arif Ahmed" class="w-full bg-stone-900 border border-white/10 rounded-lg px-3 py-2.5 text-white focus:border-spice-saffron focus:outline-none transition-colors">
+                        <p class="error-msg text-xs text-red-500 mt-1 hidden"></p>
+                    </div>
+                    <div>
+                        <label for="form-phone" class="block text-xs font-bold uppercase tracking-wider text-stone-400 mb-1.5">Mobile Phone Number *</label>
+                        <input type="tel" id="form-phone" name="phoneNumber" placeholder="e.g. 017XXXXXXXX" class="w-full bg-stone-900 border border-white/10 rounded-lg px-3 py-2.5 text-white focus:border-spice-saffron focus:outline-none transition-colors">
+                        <p class="error-msg text-xs text-red-500 mt-1 hidden"></p>
+                    </div>
+                </div>
+
+                <!-- Logistics Delivery Ground Matrix -->
+                <div class="space-y-4">
+                    <div>
+                        <label for="form-address" class="block text-xs font-bold uppercase tracking-wider text-stone-400 mb-1.5">Complete Delivery Address *</label>
+                        <textarea id="form-address" name="completeAddress" rows="2" placeholder="Holding Number, Road Name, Area Block Detail..." class="w-full bg-stone-900 border border-white/10 rounded-lg px-3 py-2.5 text-white focus:border-spice-saffron focus:outline-none transition-colors"></textarea>
+                        <p class="error-msg text-xs text-red-500 mt-1 hidden"></p>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="form-district" class="block text-xs font-bold uppercase tracking-wider text-stone-400 mb-1.5">District *</label>
+                            <input type="text" id="form-district" name="district" placeholder="e.g. Dhaka" class="w-full bg-stone-900 border border-white/10 rounded-lg px-3 py-2.5 text-white focus:border-spice-saffron focus:outline-none transition-colors">
+                            <p class="error-msg text-xs text-red-500 mt-1 hidden"></p>
+                        </div>
+                        <div>
+                            <label for="form-upazila" class="block text-xs font-bold uppercase tracking-wider text-stone-400 mb-1.5">Upazila *</label>
+                            <input type="text" id="form-upazila" name="upazila" placeholder="e.g. Mirpur" class="w-full bg-stone-900 border border-white/10 rounded-lg px-3 py-2.5 text-white focus:border-spice-saffron focus:outline-none transition-colors">
+                            <p class="error-msg text-xs text-red-500 mt-1 hidden"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Payment Method Systems Configuration Selection -->
+                <div>
+                    <span class="block text-xs font-bold uppercase tracking-wider text-stone-400 mb-2">Preferred Mobile Wallet Payment Gateway</span>
+                    <div class="grid grid-cols-2 gap-4">
+                        <label class="relative flex flex-col items-center justify-center p-4 rounded-xl bg-stone-900 border-2 border-white/5 hover:border-white/10 cursor-pointer transition-all group">
+                            <input type="radio" name="paymentMethod" value="bKash" checked class="absolute top-3 right-3 accent-pink-600">
+                            <span class="font-bold text-pink-500 tracking-wide text-base group-hover:scale-105 transition-transform">bKash</span>
+                            <span class="text-[10px] text-stone-500 mt-1 font-light">Cash on Delivery Available</span>
+                        </label>
+                        <label class="relative flex flex-col items-center justify-center p-4 rounded-xl bg-stone-900 border-2 border-white/5 hover:border-white/10 cursor-pointer transition-all group">
+                            <input type="radio" name="paymentMethod" value="Nagad" class="absolute top-3 right-3 accent-orange-600">
+                            <span class="font-bold text-orange-500 tracking-wide text-base group-hover:scale-105 transition-transform">Nagad</span>
+                            <span class="text-[10px] text-stone-500 mt-1 font-light">Fast-Track Validation</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Optional Order Notes text field area -->
+                <div>
+                    <label for="form-notes" class="block text-xs font-bold uppercase tracking-wider text-stone-400 mb-1.5">Special Packaging / Route Delivery Notes (Optional)</label>
+                    <textarea id="form-notes" name="orderNotes" rows="1" placeholder="Any specific requirements for the dispatch team..." class="w-full bg-stone-900 border border-white/10 rounded-lg px-3 py-2.5 text-white focus:border-spice-saffron focus:outline-none transition-colors"></textarea>
+                </div>
+
+                <!-- Action Button Cluster Panel Interface -->
+                <div class="flex items-center justify-end gap-3 pt-4 border-t border-white/5">
+                    <button type="button" id="modal-cancel-btn" class="px-5 py-2.5 rounded-lg bg-white/5 hover:bg-white/10 text-white text-xs font-bold uppercase tracking-wider transition-colors">
+                        Cancel
+                    </button>
+                    <button type="submit" id="form-submit-btn" class="relative overflow-hidden px-6 py-2.5 rounded-lg bg-gradient-to-r from-spice-red to-spice-saffron text-white text-xs font-bold uppercase tracking-wider border border-spice-gold/20 shadow-lg shadow-spice-red/20 transition-all flex items-center gap-2">
+                        <span id="btn-text">Confirm & Purchase</span>
+                        <div id="btn-spinner" class="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin hidden"></div>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- System Global Realtime UI Toast Element Block Notification -->
+    <div id="toast-manager" class="fixed bottom-6 right-6 z-50 max-w-sm space-y-3 pointer-events-none"></div>
+
+    <!-- Pure Frontend Client Application Logistical Architecture Script -->
+    <script>
+        // Data Registry
+        const spsData = [
+            { id: "garam-masala", name: "Garam Masala", desc: "Royal aromatic integration of pure cardamom, cinnamon, clove elements.", basePrice: 180, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8YpQAyINF4FuxoyOfcNmVnXsrsoQoB70X_PdeR0sGzg&s=10=400" },
+            { id: "coriander-powder", name: "Coriander Powder", desc: "Clean ground state from bright field-fresh coriander elements.", basePrice: 110, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIHlqftX4iRyJfCpXzb_8JuFcNnplyl6iQbDdoXOtbcQ&s=10w=400" },
+            { id: "cumin-powder", name: "Cumin Powder", desc: "Earthy roasted processing profile maximizing natural volatile essences.", basePrice: 160, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWRU313V2lWulE3_mSBDTeZOMZKoEhbgPIR0gBD-rboQ&s=10w=400" },
+            { id: "dry-chili-powder", name: "Dry Chili Powder", desc: "Vibrant high-pungency sorting profile utilizing pristine local chilies.", basePrice: 140, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9gwXTr5lwlWR8mF48SqGpLkC_RBOsw8ii1n0i9P1JOg&s=10w=400" },
+            { id: "kacchi-masala", name: "Kacchi Masala", desc: "Authentic wedding festival culinary blending configuration profile.", basePrice: 250, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT27xu5qo8L-BMJLZtiEYr40gx4Mu39-SxzkTpT4yzoZA&s=10w=400" },
+            { id: "afghani-tehari-masala", name: "Afghani Tehari Masala", desc: "Light fragrant aromatic balance calibrated for subtle rice preparations.", basePrice: 220, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIc5AUXpZKtyPQ--ud1NQemX4uQ_Xiax1tLniicIhZVQ&s=10w=400" },
+            { id: "kabuli-biryani-masala", name: "Kabuli Biryani Masala", desc: "Exquisite sweet-aromatic premium compound spice design array.", basePrice: 240, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3ESxuwg5mi_pDxOBPTnrqfsO5zxh_JJRzzbmWaqqshQ&s=10w=400" }
+        ];
+
+        const weightMultipliers = {
+            "100g": 1,
+            "200g": 1.9,
+            "250g": 2.3,
+            "500g": 4.3,
+            "1kg": 8.0
+        };
+
+        // Render Cards Ecosystem
+        function initializeProductGrid() {
+            const grid = document.getElementById('product-grid');
+            const dropdown = document.getElementById('form-product');
+            grid.innerHTML = '';
+            dropdown.innerHTML = '';
+
+            spsData.forEach((product) => {
+                // Populate Modal Select Option elements concurrently
+                const opt = document.createElement('option');
+                opt.value = product.name;
+                opt.textContent = product.name;
+                dropdown.appendChild(opt);
+
+                // Build Responsive Visual Dom Presentation Elements
+                const card = document.createElement('div');
+                card.className = "glass-card rounded-2xl overflow-hidden flex flex-col justify-between group border border-white/5 hover:border-spice-gold/20 transition-all duration-300";
+                
+                card.innerHTML = `
+                    <div class="relative overflow-hidden aspect-square bg-stone-900">
+                        <img src="${product.image}" alt="${product.name}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-80 group-hover:opacity-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-spice-charcoal to-transparent opacity-60"></div>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <h3 class="text-lg font-bold text-white tracking-wide">${product.name}</h3>
+                            <p class="text-xs text-stone-400 font-light line-clamp-2 leading-relaxed">${product.desc}</p>
+                        </div>
+                        <div class="space-y-3">
+                            <div>
+                                <label class="block text-[10px] uppercase font-bold tracking-wider text-stone-500 mb-1">Select Size</label>
+                                <div class="grid grid-cols-5 gap-1 text-[10px] font-semibold text-center">
+                                    ${Object.keys(weightMultipliers).map((w, idx) => `
+                                        <button type="button" onclick="selectCardWeight(this, '${product.id}', '${w}', ${product.basePrice})" class="weight-chip py-1.5 rounded bg-white/5 text-stone-300 border border-white/5 hover:bg-white/10 transition-all ${idx===0?'bg-spice-saffron/20 text-spice-saffron border-spice-saffron/30':''}">
+                                            ${w}
+                                        </button>
+                                    `).join('')}
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between pt-2 border-t border-white/5">
+                                <div>
+                                    <span class="block text-[9px] uppercase tracking-wider text-stone-500">Est. Price</span>
+                                    <span id="price-${product.id}" class="text-base font-bold text-white">৳${product.basePrice}</span>
+                                </div>
+                                <button type="button" onclick="triggerCheckoutFlow('${product.name}', null)" class="px-4 py-2 rounded-lg bg-gradient-to-r from-spice-red to-spice-saffron text-white text-xs font-bold uppercase tracking-wider hover:shadow-md hover:shadow-spice-red/20 transition-all transform active:scale-95">
+                                    Buy Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // Active State Modification Matrix Core
+        function selectCardWeight(btn, prodId, weight, basePrice) {
+            const container = btn.closest('.p-5');
+            container.querySelectorAll('.weight-chip').forEach(c => c.classList.remove('bg-spice-saffron/20', 'text-spice-saffron', 'border-spice-saffron/30'));
+            btn.classList.add('bg-spice-saffron/20', 'text-spice-saffron', 'border-spice-saffron/30');
+            
+            const targetedPriceSpan = document.getElementById(`price-${prodId}`);
+            const derivedPrice = Math.round(basePrice * weightMultipliers[weight]);
+            targetedPriceSpan.textContent = `৳${derivedPrice}`;
+        }
+
+        // Operational Overlay Actions Mapping
+        const orderModal = document.getElementById('order-modal');
+        const modalContainer = document.getElementById('modal-container');
+
+        function triggerCheckoutFlow(prodName, sizeVal) {
+            document.getElementById('form-product').value = prodName;
+            if(sizeVal) document.getElementById('form-weight').value = sizeVal;
+            
+            orderModal.classList.remove('hidden');
+            orderModal.classList.add('flex');
+            setTimeout(() => {
+                modalContainer.classList.remove('scale-95', 'opacity-0');
+            }, 50);
+        }
+
+        function closeCheckoutModal() {
+            modalContainer.classList.add('scale-95', 'opacity-0');
+            setTimeout(() => {
+                orderModal.classList.add('hidden');
+                orderModal.classList.remove('flex');
+                resetFormValidationState();
+            }, 300);
+        }
+
+        document.getElementById('modal-close-btn').addEventListener('click', closeCheckoutModal);
+        document.getElementById('modal-cancel-btn').addEventListener('click', closeCheckoutModal);
+
+        // Native Validation Systems & Validation UI Controls
+        const ordForm = document.getElementById('order-form');
+        
+        function resetFormValidationState() {
+            ordForm.reset();
+            ordForm.querySelectorAll('.error-msg').forEach(m => { m.classList.add('hidden'); m.textContent = ''; });
+            ordForm.querySelectorAll('input, textarea').forEach(i => i.classList.remove('border-red-500', 'border-green-500'));
+        }
+
+        ordForm.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            if(!validateModalInputs()) return;
+
+            setFormLoadingState(true);
+
+            // Harvest values cleanly
+            const payload = new FormData(ordForm);
+            const data = Object.fromEntries(payload.entries());
+            data.timestamp = new Date().toLocaleString('en-US', { timeZone: 'Asia/Dhaka' });
+
+            // Concurrent Dispatches Execution Array Architecture
+            try {
+                await Promise.all([
+                    postToGoogleAppsScript(data),
+                    postToTelegramChannel(data)
+                ]);
+                showToastNotification("Order executed beautifully! Our tracking agent will call you shortly.", "success");
+                closeCheckoutModal();
+            } catch (err) {
+                console.error(err);
+                showToastNotification("Transmission pipeline interrupted. Please verify connectivity or retry.", "error");
+            } finally {
+                setFormLoadingState(false);
+            }
+        });
+
+        function validateModalInputs() {
+            let isValid = true;
+            
+            const name = document.getElementById('form-name');
+            const phone = document.getElementById('form-phone');
+            const addr = document.getElementById('form-address');
+            const dist = document.getElementById('form-district');
+            const upaz = document.getElementById('form-upazila');
+
+            const setErr = (elem, msg) => {
+                isValid = false;
+                elem.classList.add('border-red-500');
+                const errBox = elem.closest('div').querySelector('.error-msg');
+                if(errBox) { errBox.textContent = msg; errBox.classList.remove('hidden'); }
+            };
+
+            const clearErr = (elem) => {
+                elem.classList.remove('border-red-500');
+                elem.classList.add('border-green-500');
+                const errBox = elem.closest('div').querySelector('.error-msg');
+                if(errBox) { errBox.classList.add('hidden'); }
+            };
+
+            // Checking specific length restrictions & inputs validation mapping
+            if(!name.value.trim()) setErr(name, "Customer signature identity required."); else clearErr(name);
+            
+            const bdPhoneRegex = /^(?:\+88)?01[3-9]\d{8}$/;
+            if(!bdPhoneRegex.test(phone.value.trim())) setErr(phone, "Provide a valid 11-digit Bangladeshi mobile string."); else clearErr(phone);
+            
+            if(addr.value.trim().length < 10) setErr(addr, "Comprehensive delivery details required (min 10 chars)."); else clearErr(addr);
+            if(!dist.value.trim()) setErr(dist, "Target region field context tracking required."); else clearErr(dist);
+            if(!upaz.value.trim()) setErr(upaz, "Upazila distribution center classification required."); else clearErr(upaz);
+
+            return isValid;
+        }
+
+        function setFormLoadingState(isLoading) {
+            const btn = document.getElementById('form-submit-btn');
+            const txt = document.getElementById('btn-text');
+            const spinner = document.getElementById('btn-spinner');
+
+            if(isLoading) {
+                btn.disabled = true;
+                txt.textContent = "Processing...";
+                spinner.classList.remove('hidden');
+            } else {
+                btn.disabled = false;
+                txt.textContent = "Confirm & Purchase";
+                spinner.classList.add('hidden');
+            }
+        }
+
+        // Global Toast Display Engine Block Component
+        function showToastNotification(message, type = "success") {
+            const manager = document.getElementById('toast-manager');
+            const toast = document.createElement('div');
+            toast.className = `p-4 rounded-xl shadow-2xl border text-xs font-semibold tracking-wide flex items-center gap-3 transform translate-y-4 opacity-0 transition-all duration-300 pointer-events-auto min-w-[280px] ${
+                type === 'success' ? 'bg-emerald-950 border-emerald-500/30 text-emerald-400' : 'bg-red-950 border-red-500/30 text-red-400'
+            }`;
+            
+            toast.innerHTML = `
+                <i data-lucide="${type==='success'?'check-circle':'alert-triangle'}" class="w-5 h-5 flex-shrink-0"></i>
+                <span>${message}</span>
+            `;
+            
+            manager.appendChild(toast);
+            lucide.createIcons();
+
+            setTimeout(() => { toast.classList.remove('translate-y-4', 'opacity-0'); }, 50);
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-[-4px]');
+                setTimeout(() => { toast.remove(); }, 300);
+            }, 4000);
+        }
+
+        // Functional API Integration Subroutines
+        async function postToGoogleAppsScript(formData) {
+            const queryStr = new URLSearchParams(formData).toString();
+            const url = APP_CONFIG.GOOGLE_SCRIPT_URL;
+            if(!url) {
+                console.warn("Google Web App script integration skipped. GOOGLE_SCRIPT_URL is empty.");
+                return true;
+            }
+            // If the provided URL is the Apps Script editor URL, convert to exec endpoint if possible
+            // e.g. editor URL contains '/edit' while exec endpoint ends with '/exec'
+            let endpoint = url;
+            try {
+                if(endpoint.includes('/edit')) endpoint = endpoint.replace(/\/edit.*$/, '/exec');
+            } catch(e) { /* ignore and use original */ }
+
+            const fullUrl = `${endpoint}?${queryStr}`;
+            return fetch(fullUrl, { method: 'POST', mode: 'no-cors' });
+        }
+
+        async function postToTelegramChannel(data) {
+            if(!APP_CONFIG.TELEGRAM_BOT_TOKEN || APP_CONFIG.TELEGRAM_BOT_TOKEN.includes("YOUR_TELEGRAM_BOT_TOKEN") || !APP_CONFIG.TELEGRAM_CHAT_ID || APP_CONFIG.TELEGRAM_CHAT_ID.includes("YOUR_TELEGRAM_CHAT_ID")) {
+                console.warn("Telegram dispatch processing skipped. Bot token or chat id unconfigured.");
+                return true;
+            }
+            
+            const textMessage = encodeURIComponent(
+`🚨 *NEW ORDER MATRIX DETECTED* 🚨
+───────────────────────
+📦 *Product:* ${data.productName}
+⚖️ *Weight Size:* ${data.weightSelection}
+🔢 *Quantity:* ${data.quantity} Pcs
+👤 *Customer:* ${data.customerName}
+📞 *Phone:* ${data.phoneNumber}
+📍 *Address:* ${data.completeAddress}
+🗺️ *Region:* ${data.upazila}, ${data.district}
+💳 *Method:* ${data.paymentMethod}
+⏱️ *Timestamp:* ${data.timestamp}
+───────────────────────
+⚡ *Status:* Operational Intake Ready`
+            );
+
+            const tgUrl = `https://api.telegram.org/bot${APP_CONFIG.TELEGRAM_BOT_TOKEN}/sendMessage?chat_id=${encodeURIComponent(APP_CONFIG.TELEGRAM_CHAT_ID)}&text=${textMessage}&parse_mode=Markdown`;
+            const res = await fetch(tgUrl);
+            if(!res.ok) throw new Error("Telegram delivery target communication mismatch.");
+            return true;
+        }
+
+        // Layout Animation Interceptors & Event Registries
+        document.addEventListener("DOMContentLoaded", () => {
+            initializeProductGrid();
+            lucide.createIcons();
+
+            // Sticky Scroll Matrix Interceptor configuration
+            const header = document.getElementById("main-nav");
+            window.addEventListener("scroll", () => {
+                if(window.scrollY > 50) {
+                    header.classList.remove("py-5", "bg-transparent");
+                    header.classList.add("py-3", "bg-spice-charcoal/90", "backdrop-blur-md", "border-b", "border-white/5 shadow-xl");
+                } else {
+                    header.classList.remove("py-3", "bg-spice-charcoal/90", "backdrop-blur-md", "border-b", "border-white/5", "shadow-xl");
+                    header.classList.add("py-5", "bg-transparent");
+                }
+            });
+
+            // Mobile Menu Drawer Operations Setup Matrix
+            const mMenuBtn = document.getElementById('mobile-menu-btn');
+            const mMenuClose = document.getElementById('mobile-menu-close');
+            const mMenu = document.getElementById('mobile-menu');
+
+            mMenuBtn.addEventListener('click', () => mMenu.classList.remove('hidden'));
+            mMenuClose.addEventListener('click', () => mMenu.classList.add('hidden'));
+            mMenu.querySelectorAll('.mobile-link').forEach(link => {
+                link.addEventListener('click', () => mMenu.classList.add('hidden'));
+            });
+
+            // Native Accordion Toggle Controller Logic Array Matrix
+            document.querySelectorAll('.faq-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const content = btn.nextElementSibling;
+                    const icon = btn.querySelector('[data-lucide="chevron-down"]');
+                    
+                    if(content.style.maxHeight && content.style.maxHeight !== '0px') {
+                        content.style.maxHeight = '0px';
+                        if(icon) icon.style.transform = 'rotate(0deg)';
+                    } else {
+                        document.querySelectorAll('.faq-content').forEach(c => c.style.maxHeight = '0px');
+                        document.querySelectorAll('.faq-btn i').forEach(i => i.style.transform = 'rotate(0deg)');
+                        content.style.maxHeight = content.scrollHeight + 'px';
+                        if(icon) icon.style.transform = 'rotate(180deg)';
+                    }
+                });
+            });
+        });
+    </script>
+ 
+</body>
+</html>
